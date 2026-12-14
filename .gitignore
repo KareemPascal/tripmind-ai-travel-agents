@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Third-party dataset (see data/README.md) — not redistributed
+database/
+data_process/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Training artefacts
+models/
+runs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

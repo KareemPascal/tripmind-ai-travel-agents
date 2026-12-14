@@ -1,0 +1,21 @@
+# Core multi-agent pipeline
+groq>=0.30
+langgraph>=0.2
+pandas>=2.0
+tqdm
+
+# Preference-matching fine-tuning section of the notebook
+sentence-transformers>=2.7
+transformers>=4.40
+accelerate
+scikit-learn
+torch
+nltk
+
+# Plots / dashboards
+matplotlib
+seaborn
+tensorboard
+
+# Tests
+pytest
