@@ -103,5 +103,5 @@ results/           saved experiment JSON + figures
 
 ## License
 
-© 2026 Kareem Zakaria. All rights reserved. Published for portfolio viewing
+© 2026 Kareem Pascal. All rights reserved. Published for portfolio viewing
 only. See [LICENSE](LICENSE). Dataset credits: see [data/README.md](data/README.md).
