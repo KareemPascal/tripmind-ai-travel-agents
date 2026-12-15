@@ -1,4 +1,4 @@
-# Multi-Agent Travel Planner
+# TripMind: Multi-Agent AI Travel Planner
 
 A **LangGraph** multi-agent system that turns a natural-language travel request
 ("3 days from San Francisco to Chicago, $1,700, private room, East-Asian food")
